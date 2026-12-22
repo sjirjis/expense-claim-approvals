@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumline &amp; Sparrow: expense claims (demo)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%234a1f4f'/><path d='M16 5v17m-5 0h10l-5 7z' stroke='%23ffd9c7' stroke-width='2.5' fill='%23ffd9c7'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tour.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demobar">
+  <span><strong>Demo site.</strong> The business is made up.</span>
+  <a class="tourlink" href="tour.mp4">&#9654; Watch the tour (2:09)</a>
+  <span class="demobar-links"><a id="homeLink" href="#">&larr; Portfolio</a><a id="upworkLink" href="#" target="_blank" rel="noopener">Message me on Upwork</a></span>
+</div>
+<section class="tourband" aria-labelledby="tourTitle" style="--t-ink:#2d1233;--t-accent:#9a4520">
+  <div class="tourwrap">
+    <a class="tourplay" href="tour.mp4" aria-label="Watch the video, 2:09"><img src="tour.jpg" alt="" width="1280" height="720"><span class="tourbtn"><span aria-hidden="true">&#9654;</span> Watch the video <small>2:09</small></span></a>
+    <div class="tourtext">
+      <h2 id="tourTitle">What this could do for a business</h2>
+      <ul><li>No more asking who has it</li><li>The rules apply every time</li><li>Answers when questions come up</li></ul>
+    </div>
+  </div>
+</section>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><div><b>Plumline &amp; Sparrow</b><small>Events &middot; Staff expense claims</small></div></div>
+  <button id="panelBtn" class="btn btn-outline" type="button" aria-expanded="false" aria-controls="panel">Behind the scenes</button>
+</header>
+<section class="intro">
+  <div>
+  <h1>Every claim has one status, one owner and a full history.</h1>
+  <p>No more digging through email to ask who has it. Send a claim, then switch roles and decide it.</p>
+  </div>
+  <fieldset class="roles">
+    <legend>You are viewing as</legend>
+    <div id="roles"></div>
+  </fieldset>
+</section>
+<div class="testbar" role="group" aria-label="Test the demo">
+  <span id="clock" class="clock"></span>
+  <button id="skipBtn" class="btn btn-small" type="button">Skip ahead two days</button>
+  <label class="switch"><input type="checkbox" id="failSwitch" role="switch"><span>Make email fail</span></label>
+</div>
+<nav class="tabs" aria-label="Main">
+  <a href="#claims" data-tab="claims">Claims</a>
+  <a href="#inbox" data-tab="inbox">Inbox <span id="inboxCount" class="count"></span></a>
+  <a href="#summary" data-tab="summary">Summary</a>
+  <a href="#how" data-tab="how">How it works</a>
+</nav>
+<div id="alert" role="alert"></div>
+<div id="notice" role="status"></div>
+<main id="main" tabindex="-1"><p class="loading">Opening the claims desk&hellip;</p></main>
+<footer>
+  <p>Plumline &amp; Sparrow is a made-up business. People, claims and receipts are sample data. Emails are simulated and no money moves.</p>
+  <p>Handle customer claims, refunds or approvals by email? The same pattern fits. <a id="upworkFoot" href="#" target="_blank" rel="noopener">Message me on Upwork</a></p>
+  <button id="resetBtn" class="linkbtn" type="button">Reset this demo</button>
+</footer>
+<aside id="panel" class="panel" aria-label="Behind the scenes" hidden>
+  <div class="panel-head"><h2>Behind the scenes</h2><button id="panelClose" class="btn btn-small" type="button">Close</button></div>
+  <p class="panel-note">Each step the system takes by itself. Staff wouldn't see this; it's here for the demo.</p>
+  <div id="outbox"></div>
+  <h3>What just happened</h3>
+  <ol id="log" class="log" aria-live="polite"></ol>
+</aside>
+<script type="module" src="app.js"></script>
+<script type="module" src="tour.js"></script>
+</body>
+</html>

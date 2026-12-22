@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" font-family="Courier New, monospace" font-size="15" fill="#2b2233">
+<title>Sample receipt: CEDAR ST PARKING, total $24.00</title>
+<path d="M20 12H300V396l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12z" fill="#fffdf6" stroke="#cfc6b4"/>
+<g fill="none" stroke="#2b2233" stroke-width="3"><rect x="136" y="30" width="48" height="50" rx="8"/><path d="M151 68V42h11a8 8 0 010 16h-11"/></g>
+<text x="160" y="112" text-anchor="middle" font-size="19" font-weight="bold">CEDAR ST PARKING</text>
+<text x="160" y="132" text-anchor="middle" font-size="12">made-up business - sample receipt</text>
+<path d="M44 144H276M44 250H276" stroke="#2b2233" stroke-dasharray="4 4"/>
+<text x="44" y="168">Entry 08:12</text><text x="276" y="168" text-anchor="end"></text><text x="44" y="198">Exit 18:40</text><text x="276" y="198" text-anchor="end"></text><text x="44" y="228">Day rate</text><text x="276" y="228" text-anchor="end">24.00</text>
+<text x="44" y="280" font-size="20" font-weight="bold">TOTAL</text><text x="276" y="280" text-anchor="end" font-size="20" font-weight="bold">$24.00</text>
+<text x="160" y="316" text-anchor="middle" font-size="12">thank you</text>
+</svg>

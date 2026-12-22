@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" font-family="Courier New, monospace" font-size="15" fill="#2b2233">
+<title>Sample receipt: OAKROW MARKET, total $186.25</title>
+<path d="M20 12H300V396l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12z" fill="#fffdf6" stroke="#cfc6b4"/>
+<g fill="none" stroke="#2b2233" stroke-width="3" stroke-linejoin="round"><path d="M138 52h44l-5 30h-34z"/><path d="M146 52c0-22 28-22 28 0"/></g>
+<text x="160" y="112" text-anchor="middle" font-size="19" font-weight="bold">OAKROW MARKET</text>
+<text x="160" y="132" text-anchor="middle" font-size="12">made-up business - sample receipt</text>
+<path d="M44 144H276M44 280H276" stroke="#2b2233" stroke-dasharray="4 4"/>
+<text x="44" y="168">Pillar candles x12</text><text x="276" y="168" text-anchor="end">96.00</text><text x="44" y="198">Ribbon, 6 rolls</text><text x="276" y="198" text-anchor="end">41.50</text><text x="44" y="228">Glass votives x24</text><text x="276" y="228" text-anchor="end">33.60</text><text x="44" y="258">Tax</text><text x="276" y="258" text-anchor="end">15.15</text>
+<text x="44" y="310" font-size="20" font-weight="bold">TOTAL</text><text x="276" y="310" text-anchor="end" font-size="20" font-weight="bold">$186.25</text>
+<text x="160" y="346" text-anchor="middle" font-size="12">thank you</text>
+</svg>

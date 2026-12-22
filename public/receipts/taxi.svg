@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" font-family="Courier New, monospace" font-size="15" fill="#2b2233">
+<title>Sample receipt: BLUEBIRD CABS, total $38.40</title>
+<path d="M20 12H300V396l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12l-10 12l-10-12z" fill="#fffdf6" stroke="#cfc6b4"/>
+<g fill="none" stroke="#2b2233" stroke-width="3" stroke-linejoin="round"><path d="M128 70V58l12-4 8-16h24l8 16 12 4v12z"/><path d="M152 38v-8h16v8"/></g><circle cx="144" cy="73" r="7"/><circle cx="176" cy="73" r="7"/>
+<text x="160" y="112" text-anchor="middle" font-size="19" font-weight="bold">BLUEBIRD CABS</text>
+<text x="160" y="132" text-anchor="middle" font-size="12">made-up business - sample receipt</text>
+<path d="M44 144H276M44 220H276" stroke="#2b2233" stroke-dasharray="4 4"/>
+<text x="44" y="168">Fare 9.6 mi</text><text x="276" y="168" text-anchor="end">33.40</text><text x="44" y="198">Tip</text><text x="276" y="198" text-anchor="end">5.00</text>
+<text x="44" y="250" font-size="20" font-weight="bold">TOTAL</text><text x="276" y="250" text-anchor="end" font-size="20" font-weight="bold">$38.40</text>
+<text x="160" y="286" text-anchor="middle" font-size="12">thank you</text>
+</svg>
