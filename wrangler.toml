@@ -1,0 +1,20 @@
+name = "plumline-claims-demo"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = ["/tour.mp4", "/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "claims-demo"
+database_id = "00000000-0000-0000-0000-000000000000" # use your own
+
+[vars]
+HOMEPAGE_URL = "https://steven-portfolio.steven-cc4.workers.dev/"
+UPWORK_URL = "https://www.upwork.com/freelancers/~01fefd062f114e8558"
+SANDBOX_TTL_SECONDS = "86400"
