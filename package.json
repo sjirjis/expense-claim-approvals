@@ -1,0 +1,19 @@
+{
+  "name": "expense-claim-approvals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node scripts/setup.mjs && wrangler dev --local --var HOMEPAGE_URL:http://localhost:4310/ --port 4360",
+    "test": "node tests/e2e.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource/figtree": "^5.1.0",
+    "@fontsource/fraunces": "^5.1.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0",
+    "wrangler": "^4.0.0"
+  }
+}
